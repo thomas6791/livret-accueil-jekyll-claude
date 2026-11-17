@@ -4,6 +4,10 @@ title: Abfallwirtschaft - Müll & Recycling
 permalink: /de/abfall/
 ---
 <div class="flex_img">
+    <img src="/assets/images/poubelles-de.png">
+</div>
+
+<div class="flex_img">
     <img src="/assets/images/tri.png">
 </div>
 

@@ -68,4 +68,12 @@ Pour payer, vous pouvez utiliser l'application easypark
             <h2>Equipements & maintenance</h2>
         </a>
     </li>
+    <li>
+        <a href="/fr/marche-de-noel/">
+            <div class="img_menu">
+            <img src="../assets/images/marche.png" width="100">
+            </div>
+            <h2>Marché de Noël</h2>
+        </a>
+    </li>
 </ul>

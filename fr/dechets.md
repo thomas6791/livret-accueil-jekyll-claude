@@ -4,6 +4,10 @@ title: Gestion des déchets - Poubelle & tri sélectif
 permalink: /fr/dechets/
 ---
 <div class="flex_img">
+    <img src="/assets/images/poubelles-fr.png">
+</div>
+
+<div class="flex_img">
     <img src="/assets/images/tri.png">
 </div>
 

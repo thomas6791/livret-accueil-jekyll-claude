@@ -68,4 +68,12 @@ To pay, you can use the EasyPark app
             <h2>Equipment & Maintenance</h2>
         </a>
     </li>
+    <li>
+        <a href="/en/christmas-market/">
+            <div class="img_menu">
+            <img src="../assets/images/marche.png" width="100">
+            </div>
+            <h2>Christmas Market</h2>
+        </a>
+    </li>
 </ul>

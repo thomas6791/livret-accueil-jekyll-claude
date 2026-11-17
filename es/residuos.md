@@ -4,6 +4,10 @@ title: Gestión de Residuos - Basura y Reciclaje
 permalink: /es/residuos/
 ---
 <div class="flex_img">
+    <img src="/assets/images/poubelles-es.png">
+</div>
+
+<div class="flex_img">
     <img src="/assets/images/tri.png">
 </div>
 

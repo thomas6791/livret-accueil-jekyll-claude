@@ -68,4 +68,12 @@ Zur Bezahlung können Sie die App „easypark“ nutzen
             <h2>Ausrüstung & Wartung</h2>
         </a>
     </li>
+    <li>
+        <a href="/de/weihnachtsmarkt/">
+            <div class="img_menu">
+            <img src="../assets/images/marche.png" width="100">
+            </div>
+            <h2>Weihnachtsmarkt</h2>
+        </a>
+    </li>
 </ul>

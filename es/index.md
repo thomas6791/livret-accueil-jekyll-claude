@@ -68,4 +68,12 @@ Para pagar, puede utilizar la aplicación EasyPark
             <h2>Equipos y Mantenimiento</h2>
         </a>
     </li>
+    <li>
+        <a href="/es/mercado-de-navidad/">
+            <div class="img_menu">
+            <img src="../assets/images/marche.png" width="100">
+            </div>
+            <h2>Mercado de Navidad</h2>
+        </a>
+    </li>
 </ul>

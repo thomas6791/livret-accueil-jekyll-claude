@@ -4,6 +4,10 @@ title: Waste Management - Trash & Recycling
 permalink: /en/waste/
 ---
 <div class="flex_img">
+    <img src="/assets/images/poubelles-en.png">
+</div>
+
+<div class="flex_img">
     <img src="/assets/images/tri.png">
 </div>
 
