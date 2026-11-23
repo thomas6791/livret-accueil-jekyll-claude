@@ -8,6 +8,9 @@ The Strasbourg Christmas market ("Christkindelsmärik") is one of the oldest in 
 
 Exact dates and opening hours are published on the official website: [noel.strasbourg.eu](https://noel.strasbourg.eu)
 
+## Map and guide
+[Download the Christmas market map and guide (PDF)](/assets/files/plan-guide-scn-trilingue.pdf)
+
 ## Main locations
 - **Place Broglie**: the historic market
 - **Place de la Cathédrale**: around Notre-Dame Cathedral
@@ -17,7 +20,7 @@ Exact dates and opening hours are published on the official website: [noel.stras
 ## Getting there
 Take **line C9** to the **Les Halles** stop, then walk about 10 minutes to Place Kléber. More information on the [Transport](/en/transport/) page.
 
-Avoid driving: the city centre is very busy and parking is difficult during this period.
+Avoid driving: the city centre will be closed to traffic, and the surrounding areas will be very busy, with heavy traffic and difficult parking during this period.
 
 ## Tips
 - The market is very crowded at weekends: visit on a weekday if possible.

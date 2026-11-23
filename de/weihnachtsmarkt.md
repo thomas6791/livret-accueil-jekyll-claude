@@ -9,6 +9,9 @@ Der Straßburger Weihnachtsmarkt („Christkindelsmärik“) ist einer der älte
 
 Die genauen Termine und Öffnungszeiten werden auf der offiziellen Website veröffentlicht: [noel.strasbourg.eu](https://noel.strasbourg.eu)
 
+## Plan und Führer
+[Plan und Führer des Weihnachtsmarkts herunterladen (PDF)](/assets/files/plan-guide-scn-trilingue.pdf)
+
 ## Die wichtigsten Standorte
 - **Place Broglie**: der historische Markt
 - **Place de la Cathédrale**: rund um das Straßburger Münster
@@ -18,7 +21,7 @@ Die genauen Termine und Öffnungszeiten werden auf der offiziellen Website verö
 ## Anreise
 Nehmen Sie die **Linie C9** bis zur Haltestelle **Les Halles** und gehen Sie dann etwa 10 Minuten zu Fuß bis zur Place Kléber. Weitere Informationen auf der Seite [Verkehrsmittel](/de/verkehrsmittel/).
 
-Vermeiden Sie das Auto: Die Innenstadt ist in dieser Zeit sehr voll und Parkplätze sind schwer zu finden.
+Vermeiden Sie das Auto: Die Innenstadt wird für den Verkehr gesperrt sein, und die Umgebung wird in dieser Zeit sehr voll sein, mit dichtem Verkehr und schwieriger Parkplatzsuche.
 
 ## Tipps
 - Am Wochenende ist der Markt sehr voll: Besuchen Sie ihn möglichst unter der Woche.

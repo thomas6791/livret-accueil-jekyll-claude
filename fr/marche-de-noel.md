@@ -8,6 +8,9 @@ Le marché de Noël de Strasbourg (« Christkindelsmärik ») est l'un des plus 
 
 Les dates et horaires exacts sont publiés sur le site officiel : [noel.strasbourg.eu](https://noel.strasbourg.eu)
 
+## Plan et guide
+[Télécharger le plan-guide du marché de Noël (PDF)](/assets/files/plan-guide-fr.pdf)
+
 ## Les principaux lieux
 - **Place Broglie** : le marché historique
 - **Place de la Cathédrale** : autour de la cathédrale Notre-Dame
@@ -17,7 +20,7 @@ Les dates et horaires exacts sont publiés sur le site officiel : [noel.strasbou
 ## Comment s'y rendre
 Prenez la **ligne C9** jusqu'à l'arrêt **Les Halles**, puis comptez environ 10 minutes à pied jusqu'à la place Kléber. Plus d'informations sur la page [Transports](/fr/transports/).
 
-Évitez la voiture : le centre-ville est très fréquenté et le stationnement est difficile pendant cette période.
+Évitez la voiture : le centre-ville sera fermé et les alentours seront très fréquentés avec une circulation et un stationnement difficile pendant cette période.
 
 ## Conseils
 - Le marché est très fréquenté le week-end : privilégiez la semaine si possible.
