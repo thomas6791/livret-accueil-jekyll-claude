@@ -76,4 +76,12 @@ Zur Bezahlung können Sie die App „easypark“ nutzen
             <h2>Weihnachtsmarkt</h2>
         </a>
     </li>
+    <li>
+        <a href="/de/touristische-broschueren/">
+            <div class="img_menu">
+            <img src="../assets/images/fichier.png" width="100">
+            </div>
+            <h2>Touristische Broschüren</h2>
+        </a>
+    </li>
 </ul>

@@ -76,4 +76,12 @@ To pay, you can use the EasyPark app
             <h2>Christmas Market</h2>
         </a>
     </li>
+    <li>
+        <a href="/en/tourist-brochures/">
+            <div class="img_menu">
+            <img src="../assets/images/fichier.png" width="100">
+            </div>
+            <h2>Tourist Brochures</h2>
+        </a>
+    </li>
 </ul>

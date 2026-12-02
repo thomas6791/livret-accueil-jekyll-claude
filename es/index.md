@@ -76,4 +76,12 @@ Para pagar, puede utilizar la aplicación EasyPark
             <h2>Mercado de Navidad</h2>
         </a>
     </li>
+    <li>
+        <a href="/es/folletos-turisticos/">
+            <div class="img_menu">
+            <img src="../assets/images/fichier.png" width="100">
+            </div>
+            <h2>Folletos turísticos</h2>
+        </a>
+    </li>
 </ul>
